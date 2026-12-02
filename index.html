@@ -1,0 +1,124 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abishek | Video Editor</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<header class="hero" id="home">
+  <p class="intro">I AM</p>
+  <h1 id="heroName">abishek</h1>
+  <p class="role" id="heroRole">Video Editor</p>
+
+  <div class="hero-buttons">
+    <a href="#work" class="btn light">My Work</a>
+    <a href="#contact" class="btn dark">Contact Me</a>
+  </div>
+
+  <a id="instagramLink" class="instagram" href="https://instagram.com/abishekart" target="_blank" rel="noopener">
+    ◎ <span id="instagramText">@abishekart</span>
+  </a>
+</header>
+
+<main>
+  <section id="work" class="work section">
+    <div class="section-heading">
+      <h2>My Work</h2>
+      <button id="ownerButton" class="outline-btn">🔒 Owner Upload</button>
+    </div>
+
+    <div id="videoList" class="video-grid">
+      <div class="video-card empty">
+        <span>▣</span>
+        <p>COMING SOON</p>
+      </div>
+    </div>
+
+    <div class="drive-area">
+      <a id="driveLink" href="#" target="_blank" rel="noopener" hidden>
+        Google Drive ↗
+      </a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact section">
+    <h2>Contact</h2>
+
+    <div class="contact-list">
+      <a class="contact-item" href="#contact">
+        <span>♙</span>
+        <div><small>Name</small><strong id="contactName">abishek</strong></div>
+      </a>
+
+      <a class="contact-item" id="emailLink" href="mailto:abishekart615@gmail.com">
+        <span>✉</span>
+        <div><small>Email</small><strong id="contactEmail">abishekart615@gmail.com</strong></div>
+      </a>
+
+      <a class="contact-item" id="contactInstagram" href="https://instagram.com/abishekart" target="_blank" rel="noopener">
+        <span>◎</span>
+        <div><small>Instagram</small><strong id="contactInsta">@abishekart</strong></div>
+      </a>
+
+      <a class="contact-item" id="phoneLink" href="tel:+917548816058">
+        <span>♧</span>
+        <div><small>Phone</small><strong id="contactPhone">+91 75488 16058</strong></div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<!-- OWNER LOGIN -->
+<div class="modal" id="loginModal">
+  <div class="modal-box">
+    <button class="close" id="closeLogin">×</button>
+    <h2>Owner Login</h2>
+    <input id="ownerPassword" type="password" placeholder="Enter Owner Password">
+    <button id="loginButton" class="btn light full">Login</button>
+    <p id="loginMessage"></p>
+  </div>
+</div>
+
+<!-- OWNER DASHBOARD -->
+<div class="modal" id="adminModal">
+  <div class="modal-box admin-box">
+    <button class="close" id="closeAdmin">×</button>
+    <h2>Owner Dashboard</h2>
+
+    <h3>Website Details</h3>
+    <input id="editName" placeholder="Name">
+    <input id="editRole" placeholder="Role">
+    <input id="editInstagram" placeholder="Instagram ID">
+    <input id="editInstagramUrl" placeholder="Instagram URL">
+    <input id="editContactName" placeholder="Contact Name">
+    <input id="editEmail" type="email" placeholder="Email">
+    <input id="editPhone" placeholder="Phone">
+    <input id="editDrive" type="url" placeholder="Owner Google Drive URL">
+
+    <button id="saveSettings" class="btn light full">Save Website Details</button>
+
+    <hr>
+    <h3>Video Upload</h3>
+    <input id="videoTitle" placeholder="Video Title">
+    <textarea id="videoDescription" placeholder="Description"></textarea>
+    <input id="videoFile" type="file" accept="video/mp4,video/webm,video/quicktime">
+    <button id="uploadButton" class="btn light full">Upload Video</button>
+
+    <hr>
+    <h3>Portfolio Access</h3>
+    <button id="unlockButton" class="outline-btn full">Unlock Portfolio</button>
+    <button id="lockButton" class="outline-btn full">Lock Portfolio</button>
+
+    <p id="adminMessage"></p>
+    <button id="logoutButton" class="btn dark full">Logout</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
